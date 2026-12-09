@@ -1,20 +1,20 @@
 {
-  "name": "adminsite",
-  "package": "adminsite",
-  "version": "1.0.0",
-  "title": "مكتبة adminsite للغة APL",
-  "description": "مكتبة adminsite للغة APL. كلمات عربية للغة APL تلف حزمة adminsite.",
-  "entry": "adminsite_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "adminsite"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "adminsite"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-adminsite"
+ "name": "adminsite",
+ "package": "adminsite",
+ "version": "1.0.0",
+ "title": "مكتبة adminsite للغة APL",
+ "description": "لوحة إدارة لموديلات SQLAlchemy بأسماء عربية: إضافة الصفحات والمسارات وقوالب العرض.",
+ "entry": "adminsite_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "adminsite"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "adminsite"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-adminsite"
 }
